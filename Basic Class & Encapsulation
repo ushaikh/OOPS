@@ -1,0 +1,36 @@
+Level 1: Basic Class & Encapsulation
+
+Problem: Bank Account
+Design a class BankAccount with the following requirements:
+
+Fields: accountNumber, balance (private)
+
+Methods:
+
+deposit(double amount) → adds to balance
+
+withdraw(double amount) → subtracts from balance if enough funds
+
+getBalance() → returns current balance
+
+Skeleton:
+
+public class BankAccount {
+    private String accountNumber;
+    private double balance;
+
+    public BankAccount(String accountNumber, double balance) {
+        // initialize
+    }
+
+    public void deposit(double amount) { }
+    public void withdraw(double amount) { }
+    public double getBalance() { return 0; }
+}
+
+
+Hints:
+
+Encapsulation: keep fields private.
+
+Validate withdraw amounts.
